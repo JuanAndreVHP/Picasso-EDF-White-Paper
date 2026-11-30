@@ -18,7 +18,7 @@ Last updated: November 30, 2026
 | Su Sangre | 3:23 | 89 | A minor | 75 | −12.9 | −0.2 |
 | Master Descent | 3:34 | 68 or 136 (unsure) | G minor | 60 (at 68) | −11.9 | −0.9 |
 | Pa' Lo Vacío (Mambo) | 3:47 | 130 (or 65 counted half) | G minor, with a strong C (unsure) | 123 | −8.2 | **+0.6 (over limit)** |
-| Renacer | 3:20 | 94 or 75 (unsure — drums very soft) | Rests on F, Spanish sound (B♭ minor notes) | 78 (at 94) | −14.0 | −3.3 |
+| Renacer | 3:20 | 94 or 75 (unsure — drums very soft) | B♭ minor (may end on B♭ major) | 78 (at 94) | −14.0 | −3.3 |
 | No Vivo Yo (Salsa) | 3:57 | 187 (or 94 counted half) | D minor, brighter toward C later | 185 (at 187) | −11.2 | **0.0 (at the limit)** |
 
 ## Against the HSMS v4 rules
@@ -38,7 +38,7 @@ Loudness targets by genre: reggaeton −8, mambo / salsa −11, melodic / worshi
 | Su Sangre | ✅ 3:23 | ✅ A minor | ? | ⚠️ −0.2 |
 | Master Descent | ❌ 3:34 | ⚠️ G minor — not on the list | ? | ✅ −0.9 |
 | Pa' Lo Vacío | ❌ 3:47 | ⚠️ G minor — not on the list (unsure) | ❌ −8.2 (mambo −11, about 3 dB too loud) | ❌ +0.6 |
-| Renacer | ✅ 3:20 | ⚠️ unclear — F minor is on the list; this sounds Spanish, resting on F | ✅ −14.0 (melodic −14) | ✅ −3.3 |
+| Renacer | ✅ 3:20 | ⚠️ B♭ minor — not on the list | ✅ −14.0 (melodic −14) | ✅ −3.3 |
 | No Vivo Yo | ❌ 3:57 | ✅ D minor | ✅ −11.2 (salsa −11) | ❌ 0.0 |
 
 Speed: every song fits a genre profile. Regresa Otra Vez (95) and Renacer (94, if
@@ -165,12 +165,18 @@ be named in EXCLUDE.
 
 - **Length:** 3:20.0 **Speed:** about 94 BPM, possibly 75 (unsure — the drums
   are very soft the whole song)
-- **Key:** home note F, with a Spanish / flamenco sound. The chords swing between
-  F major and B♭ minor the whole song (notes of B♭ minor, resting on F).
+- **Key:** B♭ minor. It opens on B♭ minor and the chords swing B♭m ↔ F the
+  whole song. It appears to end on a bright B♭ major chord, a "rebirth" ending
+  (low certainty — the ending is quiet). An earlier version of this log said the
+  home note was F; the bar-by-bar check showed B♭ minor fits better.
 - **Scale used by the melody:** F G♭ A♭ B♭ C D♭ E♭, plus A (most-used note: F)
 - **Melody range:** low E♭ to G♭ (narrow)
 - **Bass notes:** F 37%, B♭ 22%, C 14%
-- **Main chords:** B♭m ↔ F, back and forth
+- **Main chords:** B♭m ↔ F, back and forth, one chord per bar. Short changes:
+  E♭m (0:03, 1:40), G♭ (1:17), A♭ (2:03), C (2:28–2:36)
+- **Signature figures:** B♭ → D♭ → C (heard at 0:10 and 0:15); G♭ → F, a
+  half-step "cry" (0:59, 2:08, 2:39, 2:44)
+- **Biggest melody moment:** 2:00–2:10, F → E♭ → D♭ → C → B♭ → C → E♭ → F → G♭ → F
 - **Sound balance:** very different from the others — only 7% deep bass and
   54% middle. Voice and instruments in front, not the beat.
 - **Loudness:** −14.0 LUFS (exactly the melodic / worship target), range 4.8,
