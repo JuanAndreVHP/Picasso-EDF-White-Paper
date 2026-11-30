@@ -18,19 +18,27 @@ Last updated: November 30, 2026
 | Su Sangre | 3:23 | 89 | A minor | 75 | −12.9 | −0.2 |
 | Master Descent | 3:34 | 68 or 136 (unsure) | G minor | 60 (at 68) | −11.9 | −0.9 |
 
-## Against the HSMS rules
+## Against the HSMS v4 rules
+
+Compared against "HSMS v4 — Master Copy" (rulings RUL-001 to RUL-043).
+HSMS v4 has no fixed 92 BPM or 40-bar rule: speed comes from the genre
+profile chosen at Gate 2c, and length must be under 3:30 (RUL-017).
 
 | Rule | Regresa Otra Vez | E Cry Sax | AFM Mambo | Su Sangre | Master Descent |
 |---|---|---|---|---|---|
-| 92 BPM | ❌ 95 | ❌ 74 | ❌ 130 | ⚠️ 89 (close) | ❌ 68/136 |
-| 40 bars | ❌ 59 | ✅ 41 | ❌ 92 | ❌ 75 | ❌ 60 |
-| 2:30–3:00 long | ✅ 2:30 | ❌ 2:16 | ✅ 2:51 | ❌ 3:23 | ❌ 3:34 |
-| Peak at or under −1 dB | ❌ | ⚠️ | ❌ | ⚠️ | ✅ |
+| Under 3:30 (RUL-017) | ✅ 2:30 | ✅ 2:16 | ✅ 2:51 | ✅ 3:23 | ❌ 3:34 |
+| Speed fits a genre profile | ✅ 95 (reggaeton 88–100) | ✅ 74 (melodic 70–92) | ✅ 130 (mambo, by profile) | ✅ 89 (reggaeton or melodic) | ⚠️ 68/136 — unsure |
+| Speed in a danger zone (90–98, 100–105, 140–150) | ⚠️ 95 — competing genre must be named in EXCLUDE | — | — | — | — |
+| Key is one of the 9 locked keys (RUL-016) | ⚠️ G minor — not on the list | ⚠️ E♭/B♭ minor — not on the list | ✅ C minor | ✅ A minor | ⚠️ G minor — not on the list |
+| Peak at or under −1 dB | ❌ +0.7 | ⚠️ −0.2 | ❌ +0.1 | ⚠️ −0.2 | ✅ −0.9 |
 
-**Pattern so far:** none of the 5 songs use 92 BPM. Each song picks its own
-speed to fit its style (slow cry, reggaeton, mambo). The 92 BPM rule may
-need to become "92 BPM for melodic reggaeton; other styles set their own speed."
-This is a suggestion only — the rules change only when Juan Andre Molina approves.
+**Notes:**
+- A key that is not on the locked list may be a choice Juan made for that song,
+  or Suno may have drifted from the key in the style box. Check each song's
+  Gate 2c file to see which.
+- Master Descent is 4 seconds over the 3:30 cap.
+- Earlier versions of this log compared against an outdated May 2026 PDF
+  (fixed 92 BPM, 40 bars, 2:30–3:00). Those rules are no longer in force.
 
 ---
 
@@ -67,7 +75,7 @@ This is a suggestion only — the rules change only when Juan Andre Molina appro
   - 0:30–1:55 steady climb, getting louder the whole way
   - 1:55–2:05 loudest point
   - 2:05–2:16 drops down and ends
-- **Note:** the only song close to the 40-bar rule (about 41 bars).
+- **Note:** high sax register — HSMS v4 (RUL-038) uses this song as the model for where sax cries should sit.
 
 ## AFM Mambo
 
