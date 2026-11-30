@@ -40,7 +40,7 @@ The Picasso EDF framework imposes rigid parameters on the AI output, demonstrati
 
 | Framework Element | Constraint Specification |
 | :--- | :--- |
-| **Song Structure** | Hook-Led Ascending Arc; exactly 40 bars at 92 BPM; target duration of 2:30 to 3:00. The hook must appear first at 0:00 at half strength. |
+| **Song Structure** | Hook-Led Ascending Arc; BPM chosen by the author for each song from a fixed genre profile (e.g., melodic 70–92 BPM, reggaeton 88–100 BPM); exact bar count planned before any lyric is written; total length capped under 3:30. The hook must appear first at 0:00 at half strength. |
 | **Performance Standard** | Warm baritone, full melodic singing. Strict prohibition on rap, rasp, or grit. |
 | **Vocal Phrasing** | A mandatory vocal fermata (held note) on every 4th bar punchline. |
 | **Thematic Structure** | The "Biblical Trilogy Framework," where Parts 1 and 2 end unresolved, and Part 3 resolves with a key shift on the bridge. |
@@ -64,7 +64,7 @@ This protocol forces the AI to conform to the human author's precise architectur
 
 To enforce these rules prior to AI generation, the framework utilizes custom-built internal tools, further establishing the technical and creative labor invested by the human author:
 
-*   **BPM Vocal Sync Engine:** Ensures lyrical phrasing aligns precisely with the mandated 92 BPM structure before the lyrics are fed into the AI.
+*   **BPM Vocal Sync Engine:** Ensures lyrical phrasing aligns precisely with the song's planned BPM and bar structure before the lyrics are fed into the AI.
 *   **Studio Simulation Engine:** Allows for pre-visualization of the mix and arrangement, ensuring the sonic space matches the human author's intent.
 *   **Rhyme Detection Engine:** Verifies strict compliance with the Consonante Dominance rule, mathematically confirming the integrity of the human-authored lyrics.
 

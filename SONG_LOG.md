@@ -17,6 +17,9 @@ Last updated: November 30, 2026
 | AFM Mambo | 2:51 | 130 (or 65 counted half) | C minor, resting on G (Spanish sound) | 92 | −10.7 | **+0.1 (over limit)** |
 | Su Sangre | 3:23 | 89 | A minor | 75 | −12.9 | −0.2 |
 | Master Descent | 3:34 | 68 or 136 (unsure) | G minor | 60 (at 68) | −11.9 | −0.9 |
+| Pa' Lo Vacío (Mambo) | 3:47 | 130 (or 65 counted half) | G minor, with a strong C (unsure) | 123 | −8.2 | **+0.6 (over limit)** |
+| Renacer | 3:20 | 94 or 75 (unsure — drums very soft) | Rests on F, Spanish sound (B♭ minor notes) | 78 (at 94) | −14.0 | −3.3 |
+| No Vivo Yo (Salsa) | 3:57 | 187 (or 94 counted half) | D minor, brighter toward C later | 185 (at 187) | −11.2 | **0.0 (at the limit)** |
 
 ## Against the HSMS v4 rules
 
@@ -24,19 +27,31 @@ Compared against "HSMS v4 — Master Copy" (rulings RUL-001 to RUL-043).
 HSMS v4 has no fixed 92 BPM or 40-bar rule: speed comes from the genre
 profile chosen at Gate 2c, and length must be under 3:30 (RUL-017).
 
-| Rule | Regresa Otra Vez | E Cry Sax | AFM Mambo | Su Sangre | Master Descent |
-|---|---|---|---|---|---|
-| Under 3:30 (RUL-017) | ✅ 2:30 | ✅ 2:16 | ✅ 2:51 | ✅ 3:23 | ❌ 3:34 |
-| Speed fits a genre profile | ✅ 95 (reggaeton 88–100) | ✅ 74 (melodic 70–92) | ✅ 130 (mambo, by profile) | ✅ 89 (reggaeton or melodic) | ⚠️ 68/136 — unsure |
-| Speed in a danger zone (90–98, 100–105, 140–150) | ⚠️ 95 — competing genre must be named in EXCLUDE | — | — | — | — |
-| Key is one of the 9 locked keys (RUL-016) | ⚠️ G minor — not on the list | ⚠️ E♭/B♭ minor — not on the list | ✅ C minor | ✅ A minor | ⚠️ G minor — not on the list |
-| Peak at or under −1 dB | ❌ +0.7 | ⚠️ −0.2 | ❌ +0.1 | ⚠️ −0.2 | ✅ −0.9 |
+Loudness targets by genre: reggaeton −8, mambo / salsa −11, melodic / worship −14.
+"?" means the song's genre is not known from the file, so the target is unknown.
+
+| Song | Under 3:30 | Key on the 9 locked keys | Loudness vs. genre target | Peak at or under −1 dB |
+|---|---|---|---|---|
+| Regresa Otra Vez | ✅ 2:30 | ⚠️ G minor — not on the list | ✅ −8.1 (reggaeton −8) | ❌ +0.7 |
+| E Cry Sax | ✅ 2:16 | ⚠️ E♭/B♭ minor — not on the list | ? | ⚠️ −0.2 |
+| AFM Mambo | ✅ 2:51 | ✅ C minor | ✅ −10.7 (mambo −11) | ❌ +0.1 |
+| Su Sangre | ✅ 3:23 | ✅ A minor | ? | ⚠️ −0.2 |
+| Master Descent | ❌ 3:34 | ⚠️ G minor — not on the list | ? | ✅ −0.9 |
+| Pa' Lo Vacío | ❌ 3:47 | ⚠️ G minor — not on the list (unsure) | ❌ −8.2 (mambo −11, about 3 dB too loud) | ❌ +0.6 |
+| Renacer | ✅ 3:20 | ⚠️ unclear — F minor is on the list; this sounds Spanish, resting on F | ✅ −14.0 (melodic −14) | ✅ −3.3 |
+| No Vivo Yo | ❌ 3:57 | ✅ D minor | ✅ −11.2 (salsa −11) | ❌ 0.0 |
+
+Speed: every song fits a genre profile. Regresa Otra Vez (95) and Renacer (94, if
+that reading is right) sit in the 90–98 danger zone, so the competing genre must
+be named in EXCLUDE.
 
 **Notes:**
 - A key that is not on the locked list may be a choice Juan made for that song,
   or Suno may have drifted from the key in the style box. Check each song's
   Gate 2c file to see which.
-- Master Descent is 4 seconds over the 3:30 cap.
+- 3 songs are over the 3:30 cap: Master Descent (+4 s), Pa' Lo Vacío (+17 s),
+  No Vivo Yo (+27 s).
+- 4 songs peak at or over 0 dB. Lowering the final limiter about 1.5 dB fixes it.
 - Earlier versions of this log compared against an outdated May 2026 PDF
   (fixed 92 BPM, 40 bars, 2:30–3:00). Those rules are no longer in force.
 
@@ -126,3 +141,60 @@ profile chosen at Gate 2c, and length must be under 3:30 (RUL-017).
   - 2:10 big breakdown, drums almost gone
   - 2:20–2:45 loudest section
   - 2:50–3:34 long quiet ending, drums fade away — the "descent"
+
+## Pa' Lo Vacío — Mambo
+
+- **Length:** 3:46.8 **Speed:** about 130 BPM, fast (feels like 65 counted half)
+- **Key:** G minor (medium certainty). C is very strong: it is the most-used
+  melody note and the most-used bass note, and the music often moves to C major.
+- **Scale used by the melody:** G A B♭ C D E♭ F (most-used note: C)
+- **Melody range:** low D to F (narrow)
+- **Bass notes:** C 28%, G 24%, B♭ 13%
+- **Main chords:** Gm, C, Cm — the Gm ↔ C / Cm movement runs the whole song
+- **Sound balance:** 64% bass and deep bass, 31% middle — brighter than the
+  reggaeton songs, like AFM Mambo
+- **Loudness:** −8.2 LUFS (very loud for a mambo), range 3.5, peak +0.6 dB
+- **Map:**
+  - 0:00–0:15 soft intro, drums quiet
+  - 0:15 full band enters
+  - Short drum drops around 0:40, 1:20 and 2:30–2:50
+  - 3:00–3:45 loudest part
+  - Ends at 3:47
+
+## Renacer
+
+- **Length:** 3:20.0 **Speed:** about 94 BPM, possibly 75 (unsure — the drums
+  are very soft the whole song)
+- **Key:** home note F, with a Spanish / flamenco sound. The chords swing between
+  F major and B♭ minor the whole song (notes of B♭ minor, resting on F).
+- **Scale used by the melody:** F G♭ A♭ B♭ C D♭ E♭, plus A (most-used note: F)
+- **Melody range:** low E♭ to G♭ (narrow)
+- **Bass notes:** F 37%, B♭ 22%, C 14%
+- **Main chords:** B♭m ↔ F, back and forth
+- **Sound balance:** very different from the others — only 7% deep bass and
+  54% middle. Voice and instruments in front, not the beat.
+- **Loudness:** −14.0 LUFS (exactly the melodic / worship target), range 4.8,
+  peak −3.3 dB (plenty of headroom)
+- **Map:**
+  - Soft and steady the whole song, drums faint throughout
+  - Grows slowly from start to finish — loudest in the last 40 seconds,
+    which fits the name ("rebirth")
+
+## No Vivo Yo — Salsa
+
+- **Length:** 3:57.2 **Speed:** about 187 BPM, salsa speed (94 counted half)
+- **Key:** D minor (high certainty for the first minute). From about 1:30 the
+  music leans brighter, toward C major, and ends on a Gm ↔ C movement.
+- **Scale used by the melody:** D E F G A B♭ C (most-used notes: F, D, E)
+- **Melody range:** low D to high C
+- **Bass notes:** spread out — G 20%, D 19%, C 18%, A 15%. Salsa bass moves a lot.
+- **Main chords:** Dm, C, Gm, F
+- **Sound balance:** 67% bass and deep bass, 28% middle
+- **Loudness:** −11.2 LUFS (on the salsa target), range 3.8, peak 0.0 dB
+- **Map:**
+  - 0:00–0:45 softer opening
+  - 0:45 full band
+  - Small dip around 2:30
+  - 2:50–2:55 strongest drums
+  - Last minute is the loudest
+  - Ends at 3:57
